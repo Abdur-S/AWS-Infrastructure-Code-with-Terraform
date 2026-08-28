@@ -61,5 +61,6 @@ git push -u origin main
 
 `.gitignore` is already set up so your `.tfstate` files and credentials are never pushed.
 
+## Description
 > "Designed and deployed AWS infrastructure (VPC, subnets, EC2, security groups) as reusable, modular Terraform code, enabling repeatable one-command environment provisioning."
 
