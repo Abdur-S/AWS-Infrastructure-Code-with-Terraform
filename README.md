@@ -61,10 +61,5 @@ git push -u origin main
 
 `.gitignore` is already set up so your `.tfstate` files and credentials are never pushed.
 
-## What to put on your resume
 > "Designed and deployed AWS infrastructure (VPC, subnets, EC2, security groups) as reusable, modular Terraform code, enabling repeatable one-command environment provisioning."
 
-## Possible extensions (if you have extra time later)
-- Add an S3 backend for remote state storage.
-- Add a second (private) subnet and a NAT gateway.
-- Parameterize for multiple environments (dev/staging/prod) using `.tfvars` files.
